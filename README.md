@@ -223,4 +223,6 @@ the corresponding source. Third-party components and their licenses: `THIRD_PART
 
 ---
 
-<p align="center">Made with ❤️ for the Local AI Community by PacifAIst</p>
+<p align="center">Made with ❤️ for the Local AI Community by PacifAIst </br> <a href="https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/">
+  <img src="docs/iamges/guides/button.png" alt="Donate" height="84">
+</a> </p>
